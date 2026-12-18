@@ -1,0 +1,15 @@
+.venv/
+.runtime/
+__pycache__/
+.DS_Store
+.env
+.venv-*/
+*.sqlite*
+*.gguf
+*.ckpt
+*.part
+experiments/weights/
+experiments/comet/
+experiments/xlmr/
+experiments/nltk_data/
+experiments/local/

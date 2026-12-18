@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контекст · Редактор перевода</title>
+  <link rel="stylesheet" href="/vendor/tabler-1.4.0.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/editor.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame topbar">
+      <div class="wordmark"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span>Контекст</div>
+      <span class="route"><svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#language"/></svg>Русский <span aria-hidden="true">→</span> Английский</span>
+    </div>
+  </header>
+  <main class="frame workspace">
+    <div class="page-heading">
+      <h1>Редактор перевода</h1>
+      <button id="example" class="btn example"><svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#file-text"/></svg>Пример текста</button>
+    </div>
+    <div class="panels">
+      <section class="card editor-card" aria-labelledby="source-title">
+        <div class="panel-heading">
+          <span class="panel-icon"><svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#pencil"/></svg></span>
+          <div><div class="field-role">Оригинал</div><h2 id="source-title">Русский</h2></div>
+        </div>
+        <label for="source" class="visually-hidden">Исходный текст на русском</label>
+        <textarea id="source" maxlength="6000" placeholder="Введите или вставьте текст…" spellcheck="true"></textarea>
+        <div class="panel-actions"><span id="counter">0 / 6000</span><button id="translate" class="btn btn-primary action">Перевести <svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#arrow-right"/></svg></button></div>
+      </section>
+      <section class="card editor-card target" aria-labelledby="target-title">
+        <div class="panel-heading">
+          <span class="panel-icon"><svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#language"/></svg></span>
+          <div><div class="field-role">Перевод</div><h2 id="target-title">Английский</h2></div>
+        </div>
+        <div id="output" tabindex="0" aria-label="Английский перевод"><div class="empty-output"><div class="paper-icon" aria-hidden="true"><svg class="icon"><use href="/vendor/icons.svg#align-left"/></svg></div><span>Здесь появится перевод</span></div></div>
+        <div class="panel-actions"><span id="legend" hidden><i aria-hidden="true"></i>Принятый текст</span><button id="copy" class="btn copy" disabled><svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#copy"/></svg>Скопировать</button></div>
+      </section>
+    </div>
+    <p id="status" role="status"></p>
+    <section class="guide" aria-labelledby="guide-title">
+      <span class="guide-icon"><svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#cursor-text"/></svg></span>
+      <div><h2 id="guide-title">Как уточнить перевод</h2>
+      <p>Выделите слово или фразу в переводе. Укажите желаемый стиль и выберите подходящую замену.</p></div>
+    </section>
+  </main>
+  <aside id="picker" class="card" hidden aria-labelledby="picker-title">
+    <div class="picker-heading"><h2 id="picker-title">Варианты замены</h2><button id="close" class="btn btn-icon btn-ghost-secondary" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="/vendor/icons.svg#x"/></svg></button></div>
+    <div id="quote" lang="en"></div>
+    <form id="refine">
+      <label class="form-label" for="style">Пожелание к стилю</label>
+      <div class="inputrow"><input class="form-control" id="style" placeholder="Например, официальнее" maxlength="400"><button class="btn btn-primary" type="submit">Подобрать</button></div>
+    </form>
+    <div id="choices" class="list-group list-group-flush" aria-live="polite"></div>
+  </aside>
+</body>
+</html>
