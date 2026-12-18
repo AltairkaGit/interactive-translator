@@ -1,0 +1,338 @@
+[
+  {
+    "genre": "academic",
+    "ru": "Данные указывают на связь между освещённостью и длиной листа.",
+    "en": "The data suggest an association between light levels and leaf length.",
+    "mt": "The data indicate a relationship between the light intensity and the length of the leaf.",
+    "seconds": 0.810102
+  },
+  {
+    "genre": "academic",
+    "ru": "Этот вывод справедлив лишь для небольших выборок.",
+    "en": "This conclusion holds only for small samples.",
+    "mt": "This conclusion is only valid for small samples.",
+    "seconds": 0.540006
+  },
+  {
+    "genre": "academic",
+    "ru": "Различия могут быть связаны с возрастом участников.",
+    "en": "The differences may be related to the age of the participants.",
+    "mt": "The differences may be related to the age of the participants.",
+    "seconds": 0.662477
+  },
+  {
+    "genre": "academic",
+    "ru": "Мы не обнаружили статистически значимых различий между группами.",
+    "en": "We found no statistically significant differences between the groups.",
+    "mt": "We did not find any statistically significant differences between the groups.",
+    "seconds": 0.658801
+  },
+  {
+    "genre": "academic",
+    "ru": "При повторном анализе оценки изменились менее чем на два процента.",
+    "en": "The estimates changed by less than two percent in the second analysis.",
+    "mt": "Upon re-analysis, the rating changed by less than two percent.",
+    "seconds": 0.696294
+  },
+  {
+    "genre": "academic",
+    "ru": "Авторы не исключают, что на результат повлиял порядок вопросов.",
+    "en": "The authors cannot rule out the possibility that the order of the questions affected the result.",
+    "mt": "The authors do not rule out the possibility that the order in which the questions were presented influenced the results.",
+    "seconds": 1.005804
+  },
+  {
+    "genre": "academic",
+    "ru": "В таблице приведены средние значения за три года.",
+    "en": "The table shows the mean values for three years.",
+    "mt": "The table shows the average values over three years.",
+    "seconds": 0.501051
+  },
+  {
+    "genre": "academic",
+    "ru": "Из этого наблюдения нельзя сделать вывод о причинной связи.",
+    "en": "This observation does not establish a causal relationship.",
+    "mt": "From this observation, it is not possible to conclude a causal relationship.",
+    "seconds": 0.736445
+  },
+  {
+    "genre": "academic",
+    "ru": "Примерно треть опрошенных пропустила последний вопрос.",
+    "en": "About a third of the respondents skipped the last question.",
+    "mt": "Approximately one-third of those surveyed skipped the last question.",
+    "seconds": 0.661339
+  },
+  {
+    "genre": "academic",
+    "ru": "Погрешность возрастает по мере уменьшения выборки.",
+    "en": "The margin of error increases as the sample size decreases.",
+    "mt": "The error increases as the sample size decreases.",
+    "seconds": 0.54555
+  },
+  {
+    "genre": "academic",
+    "ru": "Для проверки этой гипотезы потребуются дополнительные данные.",
+    "en": "Further data will be needed to test this hypothesis.",
+    "mt": "Additional data will be required to test this hypothesis.",
+    "seconds": 0.582809
+  },
+  {
+    "genre": "academic",
+    "ru": "Два независимых эксперта оценивали каждый перевод по одной и той же шкале.",
+    "en": "Two independent experts assessed each translation on the same scale.",
+    "mt": "Two independent experts evaluated each translation using the same scale.",
+    "seconds": 0.625831
+  },
+  {
+    "genre": "biology",
+    "ru": "У обоих видов листья были длиннее в тени.",
+    "en": "In both species, leaves were longer in the shade.",
+    "mt": "In both species, the leaves were longer in the shade.",
+    "seconds": 0.655428
+  },
+  {
+    "genre": "biology",
+    "ru": "Северная граница ареала проходит вдоль реки.",
+    "en": "The northern boundary of the range follows the river.",
+    "mt": "The northern boundary of the range runs along a river.",
+    "seconds": 0.627291
+  },
+  {
+    "genre": "biology",
+    "ru": "Большинство птиц покинуло остров до наступления холодов.",
+    "en": "Most birds left the island before the onset of cold weather.",
+    "mt": "Most of the birds had left the island before the cold weather set in.",
+    "seconds": 0.775028
+  },
+  {
+    "genre": "biology",
+    "ru": "У молодых деревьев кора заметно светлее.",
+    "en": "Young trees have noticeably lighter bark.",
+    "mt": "The bark of young trees is noticeably lighter in color.",
+    "seconds": 0.627758
+  },
+  {
+    "genre": "biology",
+    "ru": "За десять лет численность популяции сократилась вдвое.",
+    "en": "The population halved over ten years.",
+    "mt": "Within ten years, the population size was reduced by half.",
+    "seconds": 0.661716
+  },
+  {
+    "genre": "biology",
+    "ru": "В период цветения пчёлы чаще посещали открытые участки.",
+    "en": "During flowering, bees visited open areas more often.",
+    "mt": "During the flowering period, bees were more likely to visit open areas.",
+    "seconds": 0.741287
+  },
+  {
+    "genre": "biology",
+    "ru": "Средняя длина крыла составила 42 мм.",
+    "en": "The mean wing length was 42 mm.",
+    "mt": "The average wing length was 42 mm.",
+    "seconds": 0.588505
+  },
+  {
+    "genre": "biology",
+    "ru": "Зимой эти млекопитающие активны преимущественно в сумерках.",
+    "en": "In winter, these mammals are active mainly at twilight.",
+    "mt": "In winter, these mammals are primarily active during the twilight hours.",
+    "seconds": 0.71036
+  },
+  {
+    "genre": "biology",
+    "ru": "На южном склоне снег растаял на неделю раньше.",
+    "en": "On the southern slope, the snow melted a week earlier.",
+    "mt": "On the southern slope, the snow melted a week earlier.",
+    "seconds": 0.667862
+  },
+  {
+    "genre": "biology",
+    "ru": "Гнёзда встречались только на левом берегу озера.",
+    "en": "Nests were found only on the left shore of the lake.",
+    "mt": "Nests were only found on the left bank of the lake.",
+    "seconds": 0.701959
+  },
+  {
+    "genre": "biology",
+    "ru": "Доля взрослых особей почти не изменилась.",
+    "en": "The proportion of adults remained almost unchanged.",
+    "mt": "The proportion of adults remained virtually unchanged.",
+    "seconds": 0.512022
+  },
+  {
+    "genre": "biology",
+    "ru": "У этого растения цветки раскрываются на рассвете.",
+    "en": "The flowers of this plant open at dawn.",
+    "mt": "The flowers of this plant open at dawn.",
+    "seconds": 0.538512
+  },
+  {
+    "genre": "fiction",
+    "ru": "Шёл он, шёл, а лесу конца не было.",
+    "en": "He walked and walked, but the forest went on forever.",
+    "mt": "He kept walking and walking, but the forest seemed to have no end.",
+    "seconds": 0.784624
+  },
+  {
+    "genre": "fiction",
+    "ru": "К вечеру ветер стих, и деревня уснула.",
+    "en": "By evening the wind had died down and the village had fallen asleep.",
+    "mt": "By evening, the wind had died down, and the village fell asleep.",
+    "seconds": 0.775498
+  },
+  {
+    "genre": "fiction",
+    "ru": "За печкой кто-то тихонько засмеялся.",
+    "en": "Someone chuckled softly behind the stove.",
+    "mt": "Someone chuckled softly behind the stove.",
+    "seconds": 0.459678
+  },
+  {
+    "genre": "fiction",
+    "ru": "Было у старика три сына, да ни один не любил рано вставать.",
+    "en": "The old man had three sons, and none of them liked getting up early.",
+    "mt": "The old man had three sons, but none of them liked to get up early.",
+    "seconds": 0.853835
+  },
+  {
+    "genre": "fiction",
+    "ru": "Так и остался ключ лежать на дне колодца.",
+    "en": "And so the key lay at the bottom of the well.",
+    "mt": "And so, the key remained at the bottom of the well.",
+    "seconds": 0.609451
+  },
+  {
+    "genre": "fiction",
+    "ru": "Разве я просила тебя принести мне луну?",
+    "en": "Did I ever ask you to bring me the moon?",
+    "mt": "Did I ever ask you to bring me the moon?",
+    "seconds": 0.606079
+  },
+  {
+    "genre": "fiction",
+    "ru": "Чем ближе подходила девочка, тем тише пел ручей.",
+    "en": "The closer the girl came, the more softly the brook sang.",
+    "mt": "The closer the girl got, the quieter the stream became.",
+    "seconds": 0.647204
+  },
+  {
+    "genre": "fiction",
+    "ru": "Дверь скрипнула раз, другой и затихла.",
+    "en": "The door creaked once, twice, and fell silent.",
+    "mt": "The door creaked once, twice, and then fell silent.",
+    "seconds": 0.654118
+  },
+  {
+    "genre": "fiction",
+    "ru": "До рассвета оставалось всего ничего.",
+    "en": "Dawn was just around the corner.",
+    "mt": "There was hardly any time left before dawn.",
+    "seconds": 0.512594
+  },
+  {
+    "genre": "fiction",
+    "ru": "Обещал вернуться к ужину, а вернулся через семь лет.",
+    "en": "He promised to be back by supper and came back seven years later.",
+    "mt": "I promised to return by dinner time, but I didn’t return until seven years later.",
+    "seconds": 1.040691
+  },
+  {
+    "genre": "fiction",
+    "ru": "Старый дом хранил её тайну до самой весны.",
+    "en": "The old house kept her secret until spring.",
+    "mt": "The old house kept her secret until the very spring.",
+    "seconds": 0.658231
+  },
+  {
+    "genre": "fiction",
+    "ru": "Вот тут-то лиса и попалась.",
+    "en": "And that was when the fox got caught.",
+    "mt": "That’s when the fox got caught.",
+    "seconds": 0.416735
+  },
+  {
+    "genre": "blog",
+    "ru": "Он опять слился перед встречей.",
+    "en": "He bailed on us again just before the meetup.",
+    "mt": "He drank again before the meeting.",
+    "seconds": 0.380995
+  },
+  {
+    "genre": "blog",
+    "ru": "Если честно, я вообще не понял, в чём прикол.",
+    "en": "Honestly, I didn't get the joke at all.",
+    "mt": "To be honest, I didn’t understand what the joke was at all.",
+    "seconds": 0.774087
+  },
+  {
+    "genre": "blog",
+    "ru": "Ну всё, на сегодня с меня хватит.",
+    "en": "That's it, I've had enough for today.",
+    "mt": "Well, that’s it for today; I’ve had enough.",
+    "seconds": 0.611993
+  },
+  {
+    "genre": "blog",
+    "ru": "Скинь ссылку, когда будет минутка.",
+    "en": "Send me the link when you have a minute.",
+    "mt": "Send me the link when you have a moment.",
+    "seconds": 0.49543
+  },
+  {
+    "genre": "blog",
+    "ru": "Я залип на этом видео на полчаса.",
+    "en": "I got sucked into that video for half an hour.",
+    "mt": "I was stuck watching that video for half an hour.",
+    "seconds": 0.540982
+  },
+  {
+    "genre": "blog",
+    "ru": "Поезд ушёл прямо у меня перед носом.",
+    "en": "I missed the train by seconds.",
+    "mt": "The train left right in front of my eyes.",
+    "seconds": 0.574999
+  },
+  {
+    "genre": "blog",
+    "ru": "Вот это поворот, ребята!",
+    "en": "Now that's a twist, folks!",
+    "mt": "What a twist, guys!",
+    "seconds": 0.345983
+  },
+  {
+    "genre": "blog",
+    "ru": "С утра всё пошло наперекосяк.",
+    "en": "Everything went wrong from the start this morning.",
+    "mt": "Everything went wrong from the very beginning.",
+    "seconds": 0.42003
+  },
+  {
+    "genre": "blog",
+    "ru": "Звучит круто, но я пока пас.",
+    "en": "Sounds great, but I'll pass for now.",
+    "mt": "Sounds great, but I’ll pass for now.",
+    "seconds": 0.493502
+  },
+  {
+    "genre": "blog",
+    "ru": "Короче, мы всё-таки успели.",
+    "en": "Long story short, we made it in time.",
+    "mt": "In short, we still managed to make it in time.",
+    "seconds": 0.57397
+  },
+  {
+    "genre": "blog",
+    "ru": "Пять минут, говорили они, а я ждал целый час.",
+    "en": "Five minutes, they said, and I waited a whole hour.",
+    "mt": "They said it would take five minutes, but I waited for an entire hour.",
+    "seconds": 0.826488
+  },
+  {
+    "genre": "blog",
+    "ru": "Этот трек у меня уже третий день на повторе.",
+    "en": "I've had this track on repeat for three days now.",
+    "mt": "I’ve been repeating this track for the third day already.",
+    "seconds": 0.5747
+  }
+]

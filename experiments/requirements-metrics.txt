@@ -1,0 +1,6 @@
+sacrebleu==2.5.1
+nltk==3.9.2
+hLepor==0.0.4
+numpy==1.26.4
+nptyping==2.5.0
+cloudpickle==3.1.3
